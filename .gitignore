@@ -1,0 +1,9 @@
+/_build/
+/deps/
+/doc/
+/erl_crash.dump
+/oxvg-*.tar
+/checksum-*.exs
+/native/oxvg_nif/target/
+/priv/native/*
+!/priv/native/checksum-*.exs
